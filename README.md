@@ -13,10 +13,14 @@ Open `guide/index.html` in a browser. Play or pause the five-card study, scrub f
 Run the dependency-free tests with Node.js 18 or later.
 
 ```sh
-node --test src/motion.test.mjs
+node --test src/*.test.mjs
 ```
 
 The guide contains a standalone copy of the math so it can open without a server. Keep it aligned with the module when changing the motion functions.
+
+## Photo studies
+
+`src/photo-motion.mjs` provides normalized CSS variables and updates existing elements for zoom, pan, stack, circular reveal and fade. The guide shows a synthetic illustration and optional diagram. Its image and source data can be supplied separately through an authorized application adapter.
 
 ## Editing adapters
 
