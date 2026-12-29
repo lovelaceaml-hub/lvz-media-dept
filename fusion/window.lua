@@ -1,0 +1,28 @@
+-- Alpha-only architectural aperture overlay, 28 frames at 30 fps.
+-- Composite over the live moving picture. At frame 27 the overlay is clear.
+local clear=bg("GCWindowClear",0,0,0,0,1,0)
+local wall=bg("GCWindowWall",.045,.19,.22,1,2,-5)
+local opening=rect("GCWindowOpening",.12,.24,.50,.48,.08,2,-6)
+opening:SetInput("Invert",1)
+anim(opening,"Width",{{0,.12},{5,.15},{10,.25},{15,.50},{20,1.00},{24,1.8},{27,2.8}})
+anim(opening,"Height",{{0,.24},{5,.30},{10,.48},{15,.90},{20,1.75},{24,3.10},{27,4.9}})
+wall:ConnectInput("EffectMask",opening)
+local view=merge("GCWindowWallOver",clear,wall,3,-5)
+local rim=bg("GCWindowGold",1,.74,.32,1,3,-7)
+local edge=rect("GCWindowEdge",.128,.252,.50,.48,.08,3,-8)
+edge:SetInput("Solid",0);edge:SetInput("BorderWidth",.003)
+anim(edge,"Width",{{0,.128},{5,.158},{10,.258},{15,.508},{20,1.008},{24,1.808},{27,2.808}})
+anim(edge,"Height",{{0,.252},{5,.312},{10,.492},{15,.912},{20,1.762},{24,3.112},{27,4.912}})
+rim:ConnectInput("EffectMask",edge)
+view=merge("GCWindowGoldOver",view,rim,4,-5)
+-- Recessed jamb and threshold marks travel out with the aperture.
+local trim=bg("GCWindowTeal",.20,.70,.67,1,4,-7)
+local trimMask=rect("GCWindowTrim",.15,.28,.50,.48,.08,4,-8)
+trimMask:SetInput("Solid",0);trimMask:SetInput("BorderWidth",.005)
+anim(trimMask,"Width",{{0,.15},{5,.18},{10,.28},{15,.53},{20,1.03},{24,1.83},{27,2.83}})
+anim(trimMask,"Height",{{0,.28},{5,.34},{10,.52},{15,.94},{20,1.79},{24,3.14},{27,4.94}})
+trim:ConnectInput("EffectMask",trimMask)
+local last=merge("GCWindowTrimOver",view,trim,5,-5)
+anim(last,"Blend",{{0,1},{24,1},{27,0}})
+outlet():ConnectInput("Input",last)
+return "GCWindowTrimOver"
