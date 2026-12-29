@@ -1,0 +1,37 @@
+# Keep media, working copies and project records outside this module.
+*
+!/checks/
+!/dist/
+!/docs/
+!/src/
+!/src/js/
+!/src/post/
+!/src/sources/
+!/.gitignore
+!/README.md
+!/build.py
+!/checks/captions.test.cjs
+!/checks/draft_conflicts.cjs
+!/checks/template_roundtrip.cjs
+!/dist/LVZ Media - Project template.html
+!/dist/LVZ Media - Project template.html.sha256
+!/docs/working-guide.md
+!/src/js/01-core.js
+!/src/js/02-catalog.js
+!/src/js/03-save.js
+!/src/js/04-shell.js
+!/src/js/05-directory.js
+!/src/js/05-home.js
+!/src/js/06-form.js
+!/src/js/07-collections.js
+!/src/js/08-inspect.js
+!/src/js/09-screen.js
+!/src/js/10-app.js
+!/src/layout.html
+!/src/post/captions.js
+!/src/post/print.css
+!/src/post/print.js
+!/src/post/starters.json
+!/src/sources/handbook.json
+!/src/style.css
+!/test_build.py

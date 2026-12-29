@@ -1,0 +1,774 @@
+{
+  "base": {
+    "title": "Project essentials",
+    "detail": "Set the purpose, agree on who reviews the work and keep the source material safe through delivery.",
+    "tasks": [
+      {
+        "title": "Write the brief",
+        "group": "Plan",
+        "detail": "In one sentence, name the audience, the main idea and what the viewer should feel or do.",
+        "priority": "High"
+      },
+      {
+        "title": "List the required versions",
+        "group": "Plan",
+        "detail": "For each destination, note the format, dimensions, length and any language or access needs.",
+        "priority": "High"
+      },
+      {
+        "title": "Assign the decisions",
+        "group": "Team",
+        "detail": "Choose who gathers material, who makes changes and who can approve the exact release version.",
+        "priority": "High"
+      },
+      {
+        "title": "Check permission to use each item",
+        "group": "Sources",
+        "detail": "Record where each item came from and what use is allowed. Flag anything that needs permission.",
+        "priority": "High"
+      },
+      {
+        "title": "Protect the originals",
+        "group": "Sources",
+        "detail": "Keep an untouched copy in a second location. Open a sample from that copy before editing.",
+        "priority": "High"
+      },
+      {
+        "title": "Prepare one review version",
+        "group": "Review",
+        "detail": "Give the draft a clear version name. Include one question that will help the reviewer make a decision.",
+        "priority": "Normal"
+      },
+      {
+        "title": "Consolidate feedback",
+        "group": "Review",
+        "detail": "Collect notes in one list. Include the location, the requested change and who will check it.",
+        "priority": "Normal"
+      },
+      {
+        "title": "Record the release decision",
+        "group": "Delivery",
+        "detail": "Identify the exact version under review. Record approval before sharing it beyond the review group.",
+        "priority": "High"
+      }
+    ],
+    "checks": [
+      {
+        "title": "Does the main idea land?",
+        "group": "Purpose",
+        "detail": "Ask someone unfamiliar with the project to describe the main idea after one look.",
+        "next": "Compare the answer with the brief. Clarify the first point that caused confusion."
+      },
+      {
+        "title": "Check the words",
+        "group": "Accuracy",
+        "detail": "Read every heading, name, credit and visible caption against the supplied wording.",
+        "next": "Resolve uncertain spelling or meaning with the source owner."
+      },
+      {
+        "title": "Try the intended display",
+        "group": "Access",
+        "detail": "Use the smallest expected screen or the farthest viewing position. Look at contrast and text size.",
+        "next": "Enlarge or simplify anything that takes a second attempt to read."
+      },
+      {
+        "title": "Open the delivery copy",
+        "group": "Files",
+        "detail": "Open the exact file a recipient will receive. Check the version, format and contents.",
+        "next": "Compare it with the review version and repeat this check after any change."
+      },
+      {
+        "title": "Check access from the other side",
+        "group": "Sharing",
+        "detail": "Use an authorized recipient account to check that the right material opens with the intended permissions.",
+        "next": "Resolve missing access or overly broad sharing before release."
+      }
+    ],
+    "deliverables": [
+      {
+        "title": "Editable project archive",
+        "group": "Archive",
+        "detail": "Include editable files, required source material, usage notes and a short guide to reopening the project.",
+        "next": "Open a separate copy and check for missing items before putting the working files away."
+      }
+    ],
+    "roles": [
+      {
+        "title": "Project lead",
+        "detail": "Keeps the brief, decisions and delivery list together. Resolves conflicting feedback."
+      },
+      {
+        "title": "Creative lead",
+        "detail": "Builds the work, keeps versions distinct and checks changes against the brief."
+      },
+      {
+        "title": "Reviewer",
+        "detail": "Gives specific notes and checks the revised version."
+      },
+      {
+        "title": "Approver",
+        "detail": "Confirms which exact version can be shared and where."
+      }
+    ],
+    "outline": []
+  },
+  "live": {
+    "title": "Live event",
+    "detail": "Plan room playback, capture the event and prepare an edit that carries the energy of the room.",
+    "tasks": [
+      {
+        "title": "Map the running order",
+        "group": "Plan",
+        "detail": "List each segment, its start signal, who calls the change and what should appear next.",
+        "priority": "High"
+      },
+      {
+        "title": "Walk the room",
+        "group": "Venue",
+        "detail": "Check sight lines, available power, cable routes and the path between camera positions.",
+        "priority": "Normal"
+      },
+      {
+        "title": "Plan a continuous wide view",
+        "group": "Cameras",
+        "detail": "Assign a wide shot that covers the full action while other cameras move or change framing.",
+        "priority": "High"
+      },
+      {
+        "title": "Record the room and the direct sound",
+        "group": "Audio",
+        "detail": "Capture the main audio feed and room sound separately. Make and replay a short test of both.",
+        "priority": "High"
+      },
+      {
+        "title": "Match camera settings",
+        "group": "Cameras",
+        "detail": "Use the same frame rate and a common color reference. Record a shared visual or sound cue for sync.",
+        "priority": "Normal"
+      },
+      {
+        "title": "Prepare playback and a fallback",
+        "group": "Playback",
+        "detail": "Number each cue in running order. Mark which files have sound and prepare a backup the operator can open.",
+        "priority": "High"
+      },
+      {
+        "title": "Rehearse the changes",
+        "group": "Venue",
+        "detail": "Run the opening, each handoff and the ending on the venue system. Agree how to recover from a missed cue.",
+        "priority": "High"
+      }
+    ],
+    "checks": [
+      {
+        "title": "Can the operator recover?",
+        "group": "Playback",
+        "detail": "Ask the operator to start from a middle cue and switch to the fallback.",
+        "next": "Confirm the correct picture, sound and next cue without relying on the edit computer."
+      },
+      {
+        "title": "Follow one gesture across cameras",
+        "group": "Cameras",
+        "detail": "Watch a rapid movement in the wide and close views. Compare timing, skin color and exposure.",
+        "next": "Correct the angle that jumps before repeating the check at normal speed."
+      },
+      {
+        "title": "Listen from the back of the room",
+        "group": "Audio",
+        "detail": "Check a quiet voice and a loud passage through the venue speakers.",
+        "next": "Adjust the playback level with the sound operator and repeat both cues."
+      },
+      {
+        "title": "Check the first and last beats",
+        "group": "Edit",
+        "detail": "Watch the opening and ending without skipping. Listen for missing first words or a cut-off response.",
+        "next": "Leave enough room for the audience to understand where each moment ends."
+      }
+    ],
+    "deliverables": [
+      {
+        "title": "Playback set",
+        "group": "Venue",
+        "detail": "Ordered show files with clear sound labels and a backup copy.",
+        "next": "Test the set from the actual playback device."
+      },
+      {
+        "title": "Cue sheet",
+        "group": "Venue",
+        "detail": "A short list of start signals, filenames, sound instructions and stop points.",
+        "next": "Walk the list with the operator using the final filenames."
+      },
+      {
+        "title": "Event edit",
+        "group": "Video",
+        "detail": "A continuous viewing copy with the selected angles, room sound and required captions.",
+        "next": "Play it from first frame through the end of the audience response."
+      }
+    ],
+    "roles": [
+      {
+        "title": "Show caller",
+        "detail": "Gives the start and stop signals and coordinates changes with the room team."
+      },
+      {
+        "title": "Playback operator",
+        "detail": "Runs the cue list, tests the display and keeps a fallback available."
+      },
+      {
+        "title": "Recording lead",
+        "detail": "Checks camera coverage, direct sound, room sound and synchronization."
+      }
+    ],
+    "outline": [
+      {
+        "title": "Arrival",
+        "intention": "Give the audience a sense of the space and anticipation.",
+        "watch": "Check that the first visual and sound cue lead into the event together."
+      },
+      {
+        "title": "Opening",
+        "intention": "Make the purpose of the gathering clear.",
+        "watch": "Keep the first words audible and give the audience time to look around."
+      },
+      {
+        "title": "Main moments",
+        "intention": "Build interest through changes in scale and pace.",
+        "watch": "Keep a wide view available when an angle changes or an action moves."
+      },
+      {
+        "title": "Audience response",
+        "intention": "Show how the room responds to the action.",
+        "watch": "Use reactions that belong to the moment being shown."
+      },
+      {
+        "title": "Close",
+        "intention": "Give the final gesture and response room to finish.",
+        "watch": "Let the sound settle before leaving the room."
+      }
+    ]
+  },
+  "interview": {
+    "title": "Interview or testimony",
+    "detail": "Prepare a respectful conversation and shape a clear story in the speaker’s own words.",
+    "tasks": [
+      {
+        "title": "Agree on the conversation",
+        "group": "Preparation",
+        "detail": "Explain the intended audience and use. Confirm recording permission, sensitive topics and any agreed review limits.",
+        "priority": "High"
+      },
+      {
+        "title": "Prepare open questions",
+        "group": "Preparation",
+        "detail": "Ask for a specific moment, what changed and what it meant. Leave room for an unexpected answer.",
+        "priority": "Normal"
+      },
+      {
+        "title": "Choose a quiet setting",
+        "group": "Recording",
+        "detail": "Listen for fans, traffic and echoes. Record a short answer and listen back on headphones before starting.",
+        "priority": "High"
+      },
+      {
+        "title": "Set the frame and eyeline",
+        "group": "Recording",
+        "detail": "Place the interviewer near the camera. Check the background, reflections and space for a name caption.",
+        "priority": "Normal"
+      },
+      {
+        "title": "Record quiet sound and details",
+        "group": "Recording",
+        "detail": "Capture a short stretch of room sound and details that the speaker agrees can illustrate the story.",
+        "priority": "Normal"
+      },
+      {
+        "title": "Mark complete answers",
+        "group": "Edit",
+        "detail": "Keep the question beside each selected answer in the transcript. Mark any qualification that changes its meaning.",
+        "priority": "High"
+      },
+      {
+        "title": "Check sensitive passages",
+        "group": "Review",
+        "detail": "Review identifying details, private locations and references to others against the agreed boundaries.",
+        "priority": "High"
+      }
+    ],
+    "checks": [
+      {
+        "title": "Does the answer still mean the same thing?",
+        "group": "Context",
+        "detail": "Compare the selected phrase with the original question and the full answer.",
+        "next": "Restore the missing context if the edit changes emphasis, certainty or intent."
+      },
+      {
+        "title": "Hear the quietest words",
+        "group": "Audio",
+        "detail": "Play the softest answer on one small speaker with any music in place.",
+        "next": "Adjust the competing sound first and listen again at the same volume."
+      },
+      {
+        "title": "Leave room for thought",
+        "group": "Pacing",
+        "detail": "Watch the eyes and breathing through a meaningful pause.",
+        "next": "Keep enough silence for the thought to settle before changing the image."
+      },
+      {
+        "title": "Read along with the speaker",
+        "group": "Captions",
+        "detail": "Compare captions with the spoken words. Check unfamiliar terms, name spelling and line breaks.",
+        "next": "Correct the transcript and captions together. Check that text leaves the face clear."
+      }
+    ],
+    "deliverables": [
+      {
+        "title": "Interview edit",
+        "group": "Video",
+        "detail": "The selected conversation with clear speech and only the identifying details cleared for use.",
+        "next": "Watch once for meaning and once for distracting sound or image changes."
+      },
+      {
+        "title": "Accessible transcript",
+        "group": "Text",
+        "detail": "Readable spoken text with speaker labels and useful paragraph breaks.",
+        "next": "Check the transcript against the final edit and remove any outtakes."
+      },
+      {
+        "title": "Caption file",
+        "group": "Access",
+        "detail": "Timed captions matched to the release version.",
+        "next": "Load the file in the intended player and check the opening, a quiet reply and the ending."
+      }
+    ],
+    "roles": [
+      {
+        "title": "Interviewer",
+        "detail": "Explains the purpose, listens for the speaker’s meaning and follows up without steering the answer."
+      },
+      {
+        "title": "Sound recordist",
+        "detail": "Checks the recording, listens throughout the conversation and captures quiet room sound."
+      }
+    ],
+    "outline": [
+      {
+        "title": "A specific memory",
+        "intention": "Invite the viewer into a moment the speaker remembers clearly.",
+        "watch": "Listen for enough detail to understand what was happening."
+      },
+      {
+        "title": "The situation",
+        "intention": "Give only the context needed to follow the experience.",
+        "watch": "Check that the subject’s own words establish the setting."
+      },
+      {
+        "title": "What changed",
+        "intention": "Let the speaker describe the choice, challenge or realization.",
+        "watch": "Preserve uncertainty and any pause that carries meaning."
+      },
+      {
+        "title": "Looking back",
+        "intention": "Leave the audience with the speaker’s reflection.",
+        "watch": "Allow the final thought to finish before the closing image."
+      }
+    ]
+  },
+  "film": {
+    "title": "Film or documentary",
+    "detail": "Develop a central question, organize scenes and shape a longer edit with a clear point of view.",
+    "tasks": [
+      {
+        "title": "Write the central question",
+        "group": "Development",
+        "detail": "Describe what the viewer should be curious about at the beginning and what could change by the end.",
+        "priority": "High"
+      },
+      {
+        "title": "Make a scene list",
+        "group": "Story",
+        "detail": "Give each scene a short purpose. Note what the viewer knows before it and what changes afterward.",
+        "priority": "Normal"
+      },
+      {
+        "title": "Track the evidence",
+        "group": "Research",
+        "detail": "For each factual statement, keep the original source and enough context to check what it supports.",
+        "priority": "High"
+      },
+      {
+        "title": "Identify missing coverage",
+        "group": "Production",
+        "detail": "List the locations, actions, details and ambient sounds needed to connect scenes. Separate essential material from extras.",
+        "priority": "Normal"
+      },
+      {
+        "title": "Build a rough sequence",
+        "group": "Edit",
+        "detail": "Arrange the strongest scenes before polishing transitions. Flag gaps with temporary labels.",
+        "priority": "High"
+      },
+      {
+        "title": "Check the complete cut",
+        "group": "Review",
+        "detail": "Watch without pausing. Note where attention drifts, a change is confusing or a question feels unanswered.",
+        "priority": "Normal"
+      },
+      {
+        "title": "Set the final running order",
+        "group": "Finishing",
+        "detail": "Confirm the order with the lead before finishing color, sound, captions and credits.",
+        "priority": "High"
+      }
+    ],
+    "checks": [
+      {
+        "title": "Can the viewer follow the change?",
+        "group": "Story",
+        "detail": "Ask a fresh viewer what changed and why after a key scene.",
+        "next": "Restore only the context needed to understand the next decision."
+      },
+      {
+        "title": "Check time and place",
+        "group": "Continuity",
+        "detail": "Follow screen direction, clothing, objects and ambient sound across adjoining shots.",
+        "next": "Make jumps in location or time clear when they matter."
+      },
+      {
+        "title": "Distinguish illustration from evidence",
+        "group": "Accuracy",
+        "detail": "Check whether an archive image, reconstruction or cutaway implies an event it did not show.",
+        "next": "Add context or replace the image if viewers could draw the wrong conclusion."
+      },
+      {
+        "title": "Listen across scene changes",
+        "group": "Sound",
+        "detail": "Play the last line of each scene into the opening sound of the next.",
+        "next": "Smooth abrupt room changes and protect the first and last words."
+      },
+      {
+        "title": "Inspect credits and text",
+        "group": "Finishing",
+        "detail": "Read every credit at playback speed and look for temporary labels or missing acknowledgments.",
+        "next": "Correct the master and confirm matching spellings in the release materials."
+      }
+    ],
+    "deliverables": [
+      {
+        "title": "Finished film",
+        "group": "Video",
+        "detail": "The complete program with final sound, color, opening and credits.",
+        "next": "Check the full running time and the last frame in the intended player."
+      },
+      {
+        "title": "Caption and transcript set",
+        "group": "Access",
+        "detail": "The language versions requested for the final sequence.",
+        "next": "Compare a line near the start, middle and end to catch timing drift."
+      },
+      {
+        "title": "Source and credit record",
+        "group": "Research",
+        "detail": "A private list connecting archive items, quotations and music to their usage terms and credit wording.",
+        "next": "Match every item to the final cut and retain the record with the project."
+      }
+    ],
+    "roles": [
+      {
+        "title": "Story editor",
+        "detail": "Checks scene order, missing context and whether each scene earns its place."
+      },
+      {
+        "title": "Research lead",
+        "detail": "Verifies source details and flags gaps in evidence or permission."
+      }
+    ],
+    "outline": [
+      {
+        "title": "Opening question",
+        "intention": "Give the viewer something concrete to wonder about.",
+        "watch": "Check whether the question is clear without extra explanation."
+      },
+      {
+        "title": "Context",
+        "intention": "Establish the place, stakes and perspective needed to follow the story.",
+        "watch": "Keep details that change how the next scene is understood."
+      },
+      {
+        "title": "Complication",
+        "intention": "Introduce a discovery or obstacle that changes expectations.",
+        "watch": "Let evidence support the change rather than relying on music to imply it."
+      },
+      {
+        "title": "Turning point",
+        "intention": "Show the action or insight that alters the direction of the story.",
+        "watch": "Leave the key choice and its consequences visible."
+      },
+      {
+        "title": "Afterward",
+        "intention": "Show what changed and what remains uncertain.",
+        "watch": "Let the closing image answer the opening question honestly."
+      }
+    ]
+  },
+  "design": {
+    "title": "Photo and design",
+    "detail": "Select images, build a clear layout and prepare versions for print or digital use.",
+    "tasks": [
+      {
+        "title": "List every size and use",
+        "group": "Formats",
+        "detail": "Ask for the final dimensions, orientation and file type for each placement. Confirm printer instructions if applicable.",
+        "priority": "High"
+      },
+      {
+        "title": "Make a short selection",
+        "group": "Images",
+        "detail": "Choose a small set of distinct images. Mark the strongest subject, alternate crop and space available for text.",
+        "priority": "Normal"
+      },
+      {
+        "title": "Prepare editable artwork",
+        "group": "Layout",
+        "detail": "Keep retouching on separate layers. Label the text and image groups so another editor can update them.",
+        "priority": "Normal"
+      },
+      {
+        "title": "Set a reading order",
+        "group": "Layout",
+        "detail": "Place the main message first, supporting details second and the requested action last. Check the layout at thumbnail size.",
+        "priority": "High"
+      },
+      {
+        "title": "Build each crop deliberately",
+        "group": "Formats",
+        "detail": "Adjust the crop and text position for every shape. Keep important details away from trim lines and interface controls.",
+        "priority": "High"
+      },
+      {
+        "title": "Prepare an accessible description",
+        "group": "Access",
+        "detail": "Write a short description of the image’s purpose. Include essential wording in a readable text version.",
+        "priority": "Normal"
+      },
+      {
+        "title": "Prepare a proof",
+        "group": "Review",
+        "detail": "Share a preview at the size it will be seen. For print, confirm the paper size, color settings and trim allowance with the printer.",
+        "priority": "High"
+      }
+    ],
+    "checks": [
+      {
+        "title": "Where does the eye go first?",
+        "group": "Layout",
+        "detail": "Look at the smallest preview for a moment, then look away.",
+        "next": "Give the main message more space if a secondary element wins attention."
+      },
+      {
+        "title": "Inspect edges and retouching",
+        "group": "Images",
+        "detail": "At full size, check hair, hands, shadows and repeated texture around edited areas.",
+        "next": "Compare with the original and soften any visible edge or accidental repetition."
+      },
+      {
+        "title": "Check every crop",
+        "group": "Formats",
+        "detail": "Place each version in its intended frame. Look for clipped letters, subjects or logos.",
+        "next": "Adjust each layout independently and repeat at the final size."
+      },
+      {
+        "title": "Compare screen and print",
+        "group": "Proof",
+        "detail": "Check dark detail, skin tones and small lettering on the intended display or a printer’s proof.",
+        "next": "Resolve surprises in the relevant version before preparing the final file."
+      }
+    ],
+    "deliverables": [
+      {
+        "title": "Digital image set",
+        "group": "Digital",
+        "detail": "Final image files named by size and intended use.",
+        "next": "Open every size and check the crop, transparency and legibility."
+      },
+      {
+        "title": "Print artwork if required",
+        "group": "Print",
+        "detail": "The printer’s requested format with the agreed trim, bleed and color settings.",
+        "next": "Compare the proof with the approved layout before sending it to print."
+      },
+      {
+        "title": "Accessible copy",
+        "group": "Access",
+        "detail": "An image description and selectable text for any essential words in the artwork.",
+        "next": "Read the description without the image and confirm the message is still clear."
+      }
+    ],
+    "roles": [
+      {
+        "title": "Image editor",
+        "detail": "Selects and adjusts images while protecting detail and the original files."
+      },
+      {
+        "title": "Designer",
+        "detail": "Sets the hierarchy, prepares each layout and checks the final sizes."
+      }
+    ],
+    "outline": [
+      {
+        "title": "Focal image",
+        "intention": "Establish one clear visual subject.",
+        "watch": "Check whether the crop draws attention to the intended detail."
+      },
+      {
+        "title": "Main message",
+        "intention": "Make the most important words easy to read first.",
+        "watch": "Check size and contrast at the smallest placement."
+      },
+      {
+        "title": "Supporting detail",
+        "intention": "Provide only what the viewer needs to understand the message.",
+        "watch": "Keep spacing and alignment consistent between versions."
+      },
+      {
+        "title": "Next action",
+        "intention": "Make the response or takeaway easy to find.",
+        "watch": "Keep essential information clear of the trim and any screen controls."
+      }
+    ]
+  },
+  "social": {
+    "title": "Vertical or social video",
+    "detail": "Shape a short mobile edit that makes sense with sound on or off.",
+    "tasks": [
+      {
+        "title": "Choose one takeaway",
+        "group": "Plan",
+        "detail": "Write the single idea the viewer should remember. Decide what response, if any, to invite.",
+        "priority": "High"
+      },
+      {
+        "title": "Check the intended placement",
+        "group": "Format",
+        "detail": "Confirm the required shape, length and available caption options for each placement before cutting.",
+        "priority": "High"
+      },
+      {
+        "title": "Choose the opening frame",
+        "group": "Edit",
+        "detail": "Start with a specific action, expression or useful result. Make the first visible words easy to read without sound.",
+        "priority": "Normal"
+      },
+      {
+        "title": "Reframe for the phone",
+        "group": "Edit",
+        "detail": "Keep faces, hands and key actions in view through movement. Leave space for captions and player controls.",
+        "priority": "High"
+      },
+      {
+        "title": "Time the captions",
+        "group": "Access",
+        "detail": "Break spoken text into short phrases. Let each phrase appear as it is spoken and stay long enough to read.",
+        "priority": "High"
+      },
+      {
+        "title": "Prepare a cover and copy",
+        "group": "Publishing",
+        "detail": "Choose a cover that survives a tighter crop. Draft short post text and a plain-language description.",
+        "priority": "Normal"
+      },
+      {
+        "title": "Review the ending",
+        "group": "Edit",
+        "detail": "Let the last idea land. If the video repeats, play the end into the start to check the loop.",
+        "priority": "Normal"
+      }
+    ],
+    "checks": [
+      {
+        "title": "Watch once on mute",
+        "group": "Access",
+        "detail": "Play from the opening frame with sound off and no extra explanation.",
+        "next": "Clarify the opening or captions if the point is lost."
+      },
+      {
+        "title": "Check the full phone screen",
+        "group": "Format",
+        "detail": "Preview with the player controls and post text visible. Look for overlaps with key words or faces.",
+        "next": "Move essential details into the clear area and preview again."
+      },
+      {
+        "title": "Listen on a phone speaker",
+        "group": "Audio",
+        "detail": "Listen at a comfortable level for speech that disappears under music or effects.",
+        "next": "Reduce competing sound and replay the quietest line."
+      },
+      {
+        "title": "Check the preview and ending",
+        "group": "Publishing",
+        "detail": "Compare the cover crop, first frame and last frame in the intended layout.",
+        "next": "Remove accidental black frames and confirm there is time to read the last words."
+      }
+    ],
+    "deliverables": [
+      {
+        "title": "Mobile video",
+        "group": "Video",
+        "detail": "A version for each required placement with the correct shape and caption treatment.",
+        "next": "Watch the exact delivery file from beginning to end on a phone."
+      },
+      {
+        "title": "Cover image",
+        "group": "Artwork",
+        "detail": "A clear still or layout that remains recognizable in the smaller preview.",
+        "next": "Compare the full cover with its cropped preview."
+      },
+      {
+        "title": "Post text and captions",
+        "group": "Publishing",
+        "detail": "Short post copy, an accessible description and separate captions when the player accepts them.",
+        "next": "Check spelling and make sure the player will show only one caption layer."
+      }
+    ],
+    "roles": [
+      {
+        "title": "Mobile editor",
+        "detail": "Adapts the crop, pace, text and sound for the target display."
+      },
+      {
+        "title": "Publishing lead",
+        "detail": "Checks placement requirements, previews the post and confirms release permission."
+      }
+    ],
+    "outline": [
+      {
+        "title": "First impression",
+        "intention": "Make the subject clear from the first image.",
+        "watch": "Check that the opening also works on mute."
+      },
+      {
+        "title": "Show the point",
+        "intention": "Use one action or example to support the idea.",
+        "watch": "Keep the important detail visible through any reframing."
+      },
+      {
+        "title": "Payoff",
+        "intention": "Show the result or give a direct answer.",
+        "watch": "Leave time to understand the outcome."
+      },
+      {
+        "title": "Final beat",
+        "intention": "Close with the takeaway or one clear invitation.",
+        "watch": "Watch the transition into a repeat or the next item."
+      }
+    ]
+  },
+  "blank": {
+    "title": "Blank project",
+    "detail": "Begin with an empty workspace and add only what this project needs.",
+    "tasks": [],
+    "checks": [],
+    "deliverables": [],
+    "roles": [],
+    "outline": []
+  }
+}

@@ -1,0 +1,132 @@
+[
+  {
+    "title": "Give everyone a place to start",
+    "group": "Kickoff",
+    "detail": "A new teammate should be able to find the current cut, its owner and the next decision without reading a chat history.",
+    "steps": [
+      "Write the audience, intended feeling and deliverables at the top of one shared guide.",
+      "Keep one root directory linking to the guide, sources, current work, review, delivery and archive.",
+      "Use a short folder path for each area. Link to a shared asset where it lives instead of copying it into every section.",
+      "Assign one owner and a reviewer to each task. Name who can approve release.",
+      "At handoff, record the saved version, last change, open question and next owner."
+    ],
+    "proof": "A second person opens the right version from the directory and can explain the next step."
+  },
+  {
+    "title": "Check permission for each use",
+    "group": "Planning",
+    "detail": "A recording, a private screening and a public release may involve different people and material. Track the intended audience for each.",
+    "steps": [
+      "List contributors, identifiable guests, music, photographs, artwork and third-party footage.",
+      "Record the intended use, approval status, agreed credits and any limits beside each item.",
+      "Keep consent records and contact details in restricted storage. Link only the status needed by the crew.",
+      "Flag uncertain material for the producer. Prepare a substitute or a cut that leaves it out.",
+      "Recheck the list if the audience, platform or edit changes."
+    ],
+    "proof": "The producer can trace every included item to a decision for this version and audience."
+  },
+  {
+    "title": "Turn the outline into a call sheet",
+    "group": "Planning",
+    "detail": "Work backward from moments that will happen only once. Give each one a cue, a camera position and a sound source.",
+    "steps": [
+      "Walk through the program with the person calling the event. Mark entrances, handoffs and holds.",
+      "Set arrival, access, setup, rehearsal, doors, start and wrap times with the local time zone.",
+      "Assign coverage, sound, playback and media intake. Give each role a backup for a missed cue.",
+      "Confirm power, storage, cables, sightlines, access needs and clear paths for guests.",
+      "Share the dated call sheet with the crew. Keep personal contacts in a restricted crew copy."
+    ],
+    "proof": "Each operator can name their arrival point, first cue and fallback if the order changes."
+  },
+  {
+    "title": "Capture the action and its answer",
+    "group": "Field",
+    "detail": "A wide view preserves the sequence. A hand, a listening face or the release after a gesture explains why it matters.",
+    "steps": [
+      "Match recording settings and clocks where practical. Record a common sync cue and listen on headphones.",
+      "Keep a continuous wide view and a dependable sound source through unrepeatable moments.",
+      "Assign other cameras to details and real reactions. Hold each shot before and after the action.",
+      "Record room tone and a short backup sound sample. Check a take before the room changes.",
+      "Log camera, card, take, event cue and any interruption. Label rehearsal footage separately."
+    ],
+    "proof": "A sampled scene has a sync reference, continuous sound, a usable wide shot and a genuine reaction."
+  },
+  {
+    "title": "Make and verify two copies",
+    "group": "Intake",
+    "detail": "Keep the camera card available until the person responsible for media can account for two independent copies.",
+    "steps": [
+      "Give each card a unique label. Preserve its folder structure and original filenames inside that label.",
+      "Copy the card to two separate storage locations. Write working proxies outside the original folders.",
+      "Compare a source checksum list with both copies. Investigate missing files, mismatches and zero-byte entries.",
+      "Open representative clips from each copy and check picture, sound and duration.",
+      "Log both locations and the verifier. Refer card reuse to the person responsible for the originals."
+    ],
+    "proof": "The intake record shows two matching copies, sample playback and the disposition of any exceptions."
+  },
+  {
+    "title": "Rehearse the stage cues",
+    "group": "Playback",
+    "detail": "Separate the operator’s show set from rehearsal recordings and review exports so a similar filename cannot trigger the wrong sound.",
+    "steps": [
+      "Number cues in running order. List the caller’s signal, expected sound, hold image and stop point for each.",
+      "Play the local show files through the actual display and sound system. Confirm audible and silent cues separately.",
+      "Read titles from the back row. Check screen edges, motion, levels and the first and last frames.",
+      "Rehearse a pause, a skipped cue and switching to the backup with the caller.",
+      "Record the tested file list and cue sheet together. Retest any replacement before putting it in the set."
+    ],
+    "proof": "The operator and caller can start, hold, recover and end a cue using the tested files."
+  },
+  {
+    "title": "Verify Resolve on another workstation",
+    "group": "Editing",
+    "detail": "A visible project and a saved timeline prove that edit information arrived. Check the media separately on a second account.",
+    "steps": [
+      "Record the library, project, bin and timeline. Agree on one writer per timeline and one person to integrate changes.",
+      "List used Media Pool clip IDs and source files, including nested timelines, Fusion sources, audio and transparent graphics.",
+      "Match IDs to attached proxies or originals and upload receipts. Keep required audio channels and transparency intact.",
+      "On a second account with no source drive attached, confirm writable media storage. Open a known clip in the Source Viewer and play its timeline moment with sound.",
+      "For a failure, capture the timeline, clock format, frame, clip ID, local file status and sync result before deciding what to retry."
+    ],
+    "proof": "Another editor can play a camera cut, layered graphic and sound without the originating drive, or has logged the exact failure."
+  },
+  {
+    "title": "Make words readable and accessible",
+    "group": "Finishing",
+    "detail": "Check what is already visible in the picture before choosing a subtitle track. A clean frame and a titled frame may need different files.",
+    "steps": [
+      "Confirm names, roles, languages and uncertain wording with the agreed source or speaker.",
+      "Time dialogue and meaningful sounds to the performance. Break lines at natural phrases and flag passages that feel rushed.",
+      "Check words over bright and dark shots, faces, signs and performer credits at the smallest intended viewing size.",
+      "Test the actual player with captions on and off. Watch for lost positioning, doubled lyrics and overlapping cues.",
+      "Check the first and last cue of every section against the full film. Use the same frame rate and document each section offset."
+    ],
+    "proof": "The chosen track reads cleanly in the intended player and each section starts and ends on the expected words."
+  },
+  {
+    "title": "Turn a screening into a release decision",
+    "group": "Review and delivery",
+    "detail": "Let the first viewing tell you where the story loses the audience. Use the second pass to locate the cause.",
+    "steps": [
+      "Watch once without stopping. Record where attention, emotion or understanding changed.",
+      "On the second pass, log each note with version, time, observation, proposed change and owner.",
+      "Check transitions at normal speed, dialogue and music in stereo and mono, and titles with the selected captions.",
+      "Record which changes were accepted or deferred. Confirm the exact version, outputs and audience with the approver.",
+      "Verify the exported files, durations, sound, captions and access from the recipient’s side. Send the approved links to the intended recipients."
+    ],
+    "proof": "The decision log identifies the approved cut, and a recipient can open the matching verified deliverables."
+  },
+  {
+    "title": "Archive a project that can be restored",
+    "group": "Recovery",
+    "detail": "The archive should preserve the decisions, dependencies and release files someone else would need to rebuild the edit.",
+    "steps": [
+      "Record the final timeline, project backup, source inventory, caption files, graphics, fonts and effect dependencies.",
+      "Keep approved exports separate from drafts. Mark superseded versions with dates and link the archive from the same directory.",
+      "Save a checksum list and brief restore instructions. Keep a second independent copy of the recovery material.",
+      "Restore to a separate location without overwriting the working project. Check a layered shot, sound, captions and the ending.",
+      "Document any missing dependency and who will supply it. Confirm retention decisions before removing or moving originals."
+    ],
+    "proof": "A second editor opens an isolated restore, matches the approved examples and can locate both archive copies."
+  }
+]
