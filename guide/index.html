@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motion guide</title>
+<style>
+:root{color-scheme:dark;font:16px system-ui;background:#101719;color:#f0ede5}
+*{box-sizing:border-box}body{margin:0 auto;padding:clamp(14px,3vw,36px);max-width:1100px}h1{font-size:clamp(1.7rem,4vw,3rem);margin:0}p{color:#b9c8c7;line-height:1.5}button,select,input{font:inherit}button,select{background:#223234;color:inherit;border:1px solid #496063;border-radius:8px;padding:10px 14px;min-height:44px}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #e9bb75;outline-offset:3px}.stage{position:relative;aspect-ratio:16/9;overflow:hidden;background:#182a2c;border:1px solid #496063;border-radius:12px}svg{display:block;width:100%;height:100%}.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:14px 0}.scrub{width:100%;accent-color:#e9bb75}.muted{color:#b9c8c7;font-size:.9rem}.details{border-top:1px solid #496063;padding-top:12px}
+.photoFrame{position:relative;aspect-ratio:16/9;overflow:hidden;border:1px solid #496063;border-radius:10px;background:#182a2c;isolation:isolate}
+.photoBase,.photoOverlay,.photoDiagram{position:absolute;inset:0;width:100%;height:100%}
+.photoFrame .photoBase{transform:translateX(var(--photo-pan,0%)) scale(var(--photo-zoom,1));transform-origin:center}
+.photoFrame[data-kind="reveal"] .photoBase{filter:brightness(.48)}
+.photoOverlay{display:none;clip-path:circle(var(--photo-reveal,0%) at 50% 50%)}
+.photoFrame[data-kind="reveal"] .photoOverlay{display:block}
+.photoFrame[data-kind="fade"] .photoBase{opacity:var(--photo-fade,0)}
+.photoDiagram{display:none;pointer-events:none}
+.photoFrame[data-view="diagram"] .photoDiagram{display:block}
+</style>
+<header><h1>Motion guide</h1><p>Scrub a frame-based illustration and inspect its timing.</p></header>
+<label for="preset">Motion study</label>
+<div class="controls"><select id="preset"><option value="forward">Forward carousel</option><option value="reverse">Reverse carousel</option></select><button id="play" type="button">Play</button><button id="reset" type="button">Reset</button></div>
+<div class="stage"><svg id="stage" viewBox="0 0 960 540" role="img" aria-label="Synthetic photo cards moving in depth"></svg></div>
+<label for="scrub" id="readout" class="muted">Frame 0</label><input class="scrub" id="scrub" type="range" min="0" max="119" value="0" step="1">
+<section class="details"><h2>Settings</h2><p>30 frames per second. Four seconds. Cards and colors are synthetic examples. Smoothstep easing drives the focus across five positions.</p></section>
+<section class="details"><h2>Photo motion</h2><p>Preview the same frame timing on a synthetic illustration.</p>
+<div class="controls"><label for="photoKind">Motion</label><select id="photoKind"><option value="zoom">Zoom</option><option value="pan">Pan</option><option value="stack">Stack</option><option value="reveal">Circular reveal</option><option value="fade">Fade</option></select><button id="photoToggle" type="button" aria-pressed="false">Show diagram</button></div>
+<div class="photoFrame" id="photoFrame" data-kind="zoom" data-view="picture">
+<svg class="photoBase" viewBox="0 0 960 540" role="img" aria-label="Synthetic landscape illustration"><defs><g id="sampleArt"><rect width="960" height="540" fill="#9fc4c2"/><circle cx="690" cy="125" r="54" fill="#e6b777"/><path d="M0 365 L240 125 460 365 650 205 960 355 V540 H0Z" fill="#527876"/><path d="M0 430 Q200 290 430 410 T960 345 V540 H0Z" fill="#29494c"/><path d="M0 487 Q240 405 520 477 T960 420 V540 H0Z" fill="#193438"/></g></defs><use href="#sampleArt"/></svg>
+<svg class="photoOverlay" viewBox="0 0 960 540" aria-hidden="true"><use href="#sampleArt"/></svg>
+<svg class="photoDiagram" viewBox="0 0 960 540" aria-hidden="true"><path d="M480 18 V522 M18 270 H942" stroke="#fff" stroke-width="2" stroke-dasharray="9 8"/><rect x="96" y="54" width="768" height="432" fill="none" stroke="#ffdc91" stroke-width="4"/><circle cx="480" cy="270" r="14" fill="#ffdc91"/></svg></div>
+<p class="muted" id="photoCaption">Zoom · synthetic illustration</p></section>
+<script>
+// Shared CSS properties for a normalized photo study.
+function photoVars(kind, p) {
+  if (!Number.isFinite(p)) throw new RangeError('Invalid progress');
+  p = Math.max(0, Math.min(1, p));
+  const q = p * p * (3 - 2 * p);
+  const zoom = 1 + q * (kind === 'zoom' ? .26 : .12);
+  const pan = ['pan', 'stack'].includes(kind) ? (q - .5) * 9 : 0;
+  return {'--photo-zoom': String(zoom), '--photo-pan': pan + '%',
+    '--photo-reveal': (q * 100) + '%', '--photo-fade': String(q)};
+}
+function applyPhotoMotion(element, kind, p) {
+  for (const [key, value] of Object.entries(photoVars(kind, p))) {
+    element.style.setProperty(key, value);
+  }
+}
+
+function frameAt(seconds, fps = 30) {
+  if (!Number.isFinite(seconds) || seconds < 0 || !Number.isFinite(fps) || fps <= 0) throw new RangeError('Invalid timebase');
+  return Math.round(seconds * fps);
+}
+// Frame-based motion helpers. Coordinates are normalized to the viewport.
+const clamp = (n, lo, hi) => Math.min(hi, Math.max(lo, n));
+function progress(frame, first, last) {
+  if (![frame, first, last].every(Number.isFinite) || last <= first) throw new RangeError('Invalid frame range');
+  return clamp((frame - first) / (last - first), 0, 1);
+}
+function ease(t) {
+  t = clamp(t, 0, 1);
+  return t * t * (3 - 2 * t);
+}
+function interpolate(frame, first, last, from, to) {
+  return from + (to - from) * ease(progress(frame, first, last));
+}
+function carousel({frame, first, last, count, from = 0, to = count - 1}) {
+  if (!Number.isInteger(count) || count < 1 || ![from, to].every(n => Number.isFinite(n) && n >= 0 && n <= count - 1)) throw new RangeError('Invalid carousel');
+  const focus = interpolate(frame, first, last, from, to);
+  return Array.from({length: count}, (_, index) => {
+    const offset = index - focus;
+    const distance = Math.abs(offset);
+    return {
+      index,
+      x: offset * 0.29,
+      y: Math.min(distance, 3) * 0.025,
+      scale: 1 / (1 + 0.28 * distance),
+      opacity: clamp(1 - Math.max(0, distance - 1) * 0.35, 0, 1),
+      depth: -distance
+    };
+  });
+}
+
+const photoFrame=document.querySelector('#photoFrame'),photoKind=document.querySelector('#photoKind'),photoToggle=document.querySelector('#photoToggle'),photoCaption=document.querySelector('#photoCaption');
+photoKind.onchange=()=>render(Number(scrub.value));
+photoToggle.onclick=()=>{const diagram=photoFrame.dataset.view!=='diagram';photoFrame.dataset.view=diagram?'diagram':'picture';photoToggle.setAttribute('aria-pressed',String(diagram));photoToggle.textContent=diagram?'Hide diagram':'Show diagram'};
+const stage=document.querySelector('#stage'),scrub=document.querySelector('#scrub'),preset=document.querySelector('#preset'),play=document.querySelector('#play'),readout=document.querySelector('#readout');
+const colors=['#a6c9bd','#d9ac75','#9faed5','#d39eaa','#bfc99b'];
+let running=false,handle=0,origin=0,base=0;
+function render(frame){
+ photoFrame.dataset.kind=photoKind.value;applyPhotoMotion(photoFrame,photoKind.value,frame/119);photoCaption.textContent=photoKind.options[photoKind.selectedIndex].text+' · synthetic illustration';
+ const reverse=preset.value==='reverse';
+ const cards=carousel({frame,first:0,last:119,count:5,from:reverse?4:0,to:reverse?0:4});
+ stage.innerHTML=cards.slice().sort((a,b)=>a.depth-b.depth).map(c=>{
+  const x=480+c.x*730,y=270+c.y*420,w=360*c.scale,h=225*c.scale;
+  return '<g opacity="'+c.opacity+'" transform="translate('+x+' '+y+')"><rect x="'+(-w/2+5)+'" y="'+(-h/2+9)+'" width="'+w+'" height="'+h+'" rx="10" fill="#0b1416"/><rect x="'+(-w/2)+'" y="'+(-h/2)+'" width="'+w+'" height="'+h+'" rx="10" fill="'+colors[c.index]+'"/><text text-anchor="middle" dominant-baseline="middle" fill="#152426" font-size="'+(36*c.scale)+'">Study '+(c.index+1)+'</text></g>';
+ }).join('');
+ scrub.value=frame;readout.textContent='Frame '+frame+' / 119 · '+(frame/30).toFixed(2)+' s';
+}
+function stop(){running=false;cancelAnimationFrame(handle);play.textContent='Play'}
+function tick(now){if(!running)return;const f=Math.min(119,base+Math.floor((now-origin)*30/1000));render(f);if(f===119){stop();return}handle=requestAnimationFrame(tick)}
+play.onclick=()=>{if(running){stop();return}base=Number(scrub.value);if(base===119){base=0;render(0)}running=true;play.textContent='Pause';origin=performance.now();handle=requestAnimationFrame(tick)};
+document.querySelector('#reset').onclick=()=>{stop();render(0)};
+scrub.oninput=()=>{stop();render(Number(scrub.value))};
+preset.onchange=()=>{stop();render(0)};
+render(0);
+</script></html>
