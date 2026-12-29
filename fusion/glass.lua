@@ -62,5 +62,15 @@ anim(ring,"Height",{{0,.022},{126,.022},{130,.066},{134,.105}})
 ringcolor:ConnectInput("EffectMask",ring)
 local last=merge("DemoGlassTapOver",overlay,ringcolor,12,-3)
 anim(last,"Blend",{{0,0},{125,0},{127,.85},{130,.55},{134,0}})
+-- Slide the control toward the connected state and clear its label.
+local button=assert(comp:FindTool("GCAnswerButton"))
+local detail=assert(comp:FindTool("GCAnswerDetail"))
+local textlayer=assert(comp:FindTool("DemoGlassTitleOver"))
+local swipe={{0,.5,.50},{93,.5,.50},{98,.496,.5},{100,.497,.5},{103,.505,.5},{106,.535,.5},{109,.6,.5},{112,.676,.5},{115,.719,.5},{117,.731,.5},{119,.728,.5},{134,.728,.5}}
+slide(button,swipe)
+slide(detail,swipe)
+anim(textlayer,"Blend",{{0,0},{16,0},{24,1},{96,1},{100,.63},{105,0},{134,0}})
+anim(detail,"Blend",{{0,0},{12,0},{16,1},{121,1},{126,0},{134,0}})
+anim(button,"Blend",{{0,0},{12,0},{16,1},{121,1},{126,0},{134,0}})
 outlet():ConnectInput("Input",last)
 return "DemoGlassVisible"
