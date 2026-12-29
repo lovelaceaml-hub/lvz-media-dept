@@ -24,6 +24,11 @@ These are editable Lua source templates for a Fusion composition. They are gener
 | type-roll.lua | Focus roll and panel | None |
 | road.lua | Layered illustrated road and car | Optional ROAD_SEED, ROAD_STOP, ROAD_DATE, ROAD_CORAL, ROAD_MINT globals |
 
+| homeletters.lua | Individual letter arrival | None |
+| glint.lua | Moving light accents | None |
+| window.lua | Expanding aperture | None |
+| wave.lua | Phase-offset photo movement | PIC, W, H 1–5 |
+
 ## Verification and resource limits
 
 Run the source-only checks with `node --test fusion/templates.test.mjs`. They cover placeholder shapes, balanced delimiters and prohibited external operations. They cannot validate Fusion input names, rendering, typography, timing or picture quality. The JavaScript motion tests and guide control harness are separate from native Fusion checks.
