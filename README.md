@@ -22,6 +22,10 @@ The guide contains a standalone copy of the math so it can open without a server
 
 `src/photo-motion.mjs` provides normalized CSS variables and updates existing elements for zoom, pan, stack, circular reveal and fade. The guide shows a synthetic illustration and optional diagram. Its image and source data can be supplied separately through an authorized application adapter.
 
+## Verification status
+
+The motion module passed 4 Node unit tests and the photo module passed 2. A simulated DOM control harness checked playback, scrubbing, direction, reset and the diagram toggle. This harness does not verify browser rendering or accessibility with assistive technology.
+
 ## Editing adapters
 
-Treat editor adapters as proposals until tested in an isolated composition. Preserve existing timelines and source media. Verify frame timing, picture, sound and saved state in the editor before applying an adapter to a production edit.
+The [Fusion source templates](fusion/README.md) include isolated-composition wiring and source-only checks. Native previews informed their design, but the sanitized templates have not been rendered or approved. Treat editor adapters as proposals until tested in an isolated composition. Preserve existing timelines and source media. Verify frame timing, picture, sound and saved state in the editor before applying an adapter to a production edit.
