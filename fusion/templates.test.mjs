@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 
 const names = ['base.lua','departure.lua','drum.lua','fan.lua','glass.lua',
-  'grid.lua','portrait-orbit.lua','road.lua','shallow-arc.lua','title.lua','type-roll.lua'];
+  'glint.lua','grid.lua','homeletters.lua','portrait-orbit.lua','road.lua','shallow-arc.lua','title.lua','type-roll.lua','wave.lua','window.lua'];
 function balanced(source) {
   const stack = [];
   let quote = null;
