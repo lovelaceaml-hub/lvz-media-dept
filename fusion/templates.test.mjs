@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 
 const names = ['base.lua','departure.lua','drum.lua','fan.lua','glass.lua',
-  'glint.lua','grid.lua','homeletters.lua','portrait-orbit.lua','road.lua','shallow-arc.lua','title.lua','type-roll.lua','wave.lua','window.lua'];
+  'glint.lua','grid.lua','homeletters.lua','miniature.lua','pan.lua','portrait-orbit.lua','road.lua','shallow-arc.lua','title.lua','type-roll.lua','wave.lua','window.lua'];
 function balanced(source) {
   const stack = [];
   let quote = null;
@@ -32,7 +32,7 @@ for (const name of names) {
     assert.ok(balanced(src), 'unbalanced delimiters');
     assert.doesNotMatch(src, /https?:\/\/|\/Users\/|\/var\/|os\.execute|io\.popen|dofile|require\s*\(|RemoveTool|DeleteTool|SaveFile|Render\(/i);
     for (const token of src.match(/__[A-Z0-9_]+__/g) || []) {
-      assert.match(token, /^__(?:(?:PIC|W|H)[1-9]|P0[13])__$/);
+      assert.match(token, /^__(?:(?:PIC|W|H)[1-9]|P(?:0[1378]|15))__$/);
     }
   });
 }
