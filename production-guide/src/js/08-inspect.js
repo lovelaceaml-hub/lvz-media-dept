@@ -56,9 +56,9 @@ function compareFrame(r){
  function receiptView(){
   const list=A.rows,received=list.filter(x=>x.matched).length;
   return header('Media status','Dated sender check · '+A.asOf,stack(btn('csv:receipts','Receipts CSV','save'),btn('getchecker','Local file checker','save','btn dark')))+
-  `<div class="receiptSummary"><div><h3>${received}<span> / ${list.length}</span></h3>${p(A.summary)}${stack(btn('pending','Show pending','list','btn'),btn('go:files/verify','Check playback','film','btn'))}</div>
+  `<div class="receiptSummary"><div><h3>${received}<span> / ${list.length}</span></h3>${p(A.summary)}${stack(list.some(x=>x.state==='Pending')?btn('pending',filter.state==='Pending'?'Show all':'Show pending','list','btn'):'',btn('go:files/verify','Check playback','film','btn'))}</div>
   <div class="coverage">${A.sections.map((r,i)=>action('receiptsection:'+i,`<span>${e(r.title)}</span><progress class="${r.received<r.total?'partial':''}" value="${r.received}" max="${r.total}"></progress><code>${r.received}/${r.total}</code>`,'coverageLine')).join('')}</div></div>
-  ${tip('A copy on the sender is only the first check','The snapshot compares saved clip links and remote receipts. Sections share sources, so their counts overlap. Download the checker on the receiving workstation, then play the timeline and record the result.')}`+
+  ${tip('A copy on the sender is only the first check','The snapshot compares saved clip links and remote receipts. Match the media ID and file location when a clip name appears more than once. Download the checker on the receiving workstation, then play the timeline and record the result.')}`+
   filterBar('receipts',list)+`<div id="rowResults"></div>`
  }
  function receiptRows(list){return `<div class="receiptRows">${list.map(r=>action('receipt:'+r.id,`<time>${num(r.frame)?tm(r.frame):'—'}</time><div><b>${e(r.name)}</b><small>${meta(r.section,r.type)}</small></div><code>${e(r.id.slice(0,8))}</code><span>${bytes(r.bytes)}</span>${pill(r.state)}`,'receiptRow')).join('')}</div>`}
