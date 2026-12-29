@@ -26,6 +26,6 @@ These are editable Lua source templates for a Fusion composition. They are gener
 
 ## Verification and resource limits
 
-Static checks cover placeholder shapes, balanced delimiters and prohibited external operations. They cannot validate Fusion input names, rendering, typography, timing or picture quality. The JavaScript motion tests and guide control harness are separate from native Fusion checks.
+Run the source-only checks with `node --test fusion/templates.test.mjs`. They cover placeholder shapes, balanced delimiters and prohibited external operations. They cannot validate Fusion input names, rendering, typography, timing or picture quality. The JavaScript motion tests and guide control harness are separate from native Fusion checks.
 
 High-resolution stacks inside nested timelines can exceed memory on a 16 GB machine. Use authorized low-resolution inputs and one layer at a time. Avoid modifying an existing connected graph. No template is a production render or a substitute for a saved-state and playback review. The road polygon fallback may produce rectangles on hosts without the expected mask support, so inspect the geometry.
