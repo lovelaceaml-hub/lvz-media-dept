@@ -6,7 +6,7 @@ These are editable Lua source templates for a Fusion composition. They are gener
 
 1. Use a new, isolated, disposable Fusion composition with the intended frame format and range. Never run against an existing connected graph. The helpers find tools by name and reconnect the output, which can alter an existing composition.
 2. Choose one body file and concatenate `base.lua` followed by that body as one Lua chunk. The body uses local helpers from the base. The templates do not launch an editor, save, render or start automatically.
-3. Replace placeholders in the body before running. `__PIC1__` through `__PIC9__` are quoted Media Pool ID string contents, used only where present. `__W1__` through `__W9__` and `__H1__` through `__H9__` are positive numeric source pixel dimensions without quotes. `__P01__` and `__P03__` are quoted Media Pool ID string contents for the title and glass bodies respectively. Supply only authorized inputs in the editor. Keep actual IDs and media outside this repository.
+3. Replace placeholders in the body before running. `__PIC1__` through `__PIC9__` are quoted Media Pool ID string contents, used only where present. `__W1__` through `__W9__` and `__H1__` through `__H9__` are positive numeric source pixel dimensions without quotes. `__P01__`, `__P03__`, `__P07__`, `__P08__` and `__P15__` are quoted Media Pool ID string contents for the title, glass, whip and miniature bodies. Supply only authorized inputs in the editor. Keep actual IDs and media outside this repository.
 4. Inspect the resulting graph and output in the isolated composition. Check timing, framing, source access, picture, sound and saved state before considering use in a production timeline. These templates do not create audio.
 
 ## Bodies
@@ -28,6 +28,9 @@ These are editable Lua source templates for a Fusion composition. They are gener
 | glint.lua | Moving light accents | None |
 | window.lua | Expanding aperture | None |
 | wave.lua | Phase-offset photo movement | PIC, W, H 1–5 |
+
+| pan.lua | Directional whip | P08 outgoing, P07 incoming |
+| miniature.lua | Tilt focus and layered scenery | P15 |
 
 ## Verification and resource limits
 
