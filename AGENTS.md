@@ -16,3 +16,7 @@ Read the current private project Directory, production desk, creative guide and 
 - Maintain one project Directory, one working guide and one production desk. Record scene owner, intended placement, exact source/asset/version, unresolved blockers, next preview and verified status; update as work changes. Preserve recoverability and avoid scattered duplicates.
 - Publish AI operating instructions to the shared documentation and this repo's general guidance, not to team chat. Team chat is for authorized feedback, material progress and usable deliverables.
 - Do not use this public repository to store private assets, identities, references, project links or secrets.
+
+## Reusable motion library
+
+Produce many distinct kinetic type, animated speech bubbles, transition/reveal mechanics, alert and notification treatments. Keep the established project visual language, but vary motion, composition and rhythm instead of recoloring one template. Use quick purposeful cues with editable generic labels until approved scene placement. Consolidate transparent masters, editable generators, a manifest and actual decoded/composited previews into organized packs. Verify alpha endpoints and output framing; keep candidate versus integrated/approved status clear. Assign separate motion-family workers without pausing unrelated scene production or modifying active timelines. Keep private media and production references in their authorized storage.
