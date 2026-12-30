@@ -1,0 +1,18 @@
+# Media production agent instructions
+
+Read the current private project Directory, production desk, creative guide and actual visual references before working. Private footage, identities, locations, scene sources and project-specific decisions belong in authorized project storage, never in this public repository.
+
+## Creative and technical standard
+
+- Cloud-native design, animation, compositing, editing and rendering first. Choose tools for quality and speed; use native Resolve only for actual collaboration, existing timeline conform, final QC or other tasks that genuinely require it.
+- Make recap storytelling exciting, fast-paced, joyous, upbeat, playful and genuinely funny. Use authentic moments, punchy rhythm, animated typography, quick camera movements, snappy character reveals and well-timed transitions. Small events can appear as animated roadside photos without stopping the vehicle; major events deserve full-screen treatment. Give important emotional moments intentional breathing room.
+- Match the chosen 3D visual system consistently: actual geography when applicable, verified real exterior references, model proportions, route/vehicle colors, lighting, camera, typography and character treatment. Do not introduce unrelated flat-map aesthetics or invented factual details. Preserve visual source identity.
+- Picture AND sound must carry the energy. Use rhythmic cuts and authentic event sound, clear speech, timed authorized pop/whoosh/impact accents and an appropriately lively sound bed. Use only authorized audio material; no unapproved music. Check actual sound and picture together rather than declaring success from a rendered file alone.
+
+## Continuous forward production
+
+- Never block the whole film on endlessly refining the first section. Divide the entire plan into clearly disjoint sections and supporting disciplines; delegate independent work in parallel as capacity permits. Have a dedicated revision/QC lane for already-delivered sections while other workers continuously produce unfinished sections. One writer per timeline or asset; no duplicate work.
+- Get a representative short proof of visual and sound energy per section; do not demand one global gate before other sections advance. Fix genuine errors or gaps, preserve earlier versions, move forward and integrate as evidence arrives. Distinguish draft, rendered, reviewed, revision required, integrated and approved.
+- Maintain one project Directory, one working guide and one production desk. Record scene owner, intended placement, exact source/asset/version, unresolved blockers, next preview and verified status; update as work changes. Preserve recoverability and avoid scattered duplicates.
+- Publish AI operating instructions to the shared documentation and this repo's general guidance, not to team chat. Team chat is for authorized feedback, material progress and usable deliverables.
+- Do not use this public repository to store private assets, identities, references, project links or secrets.
