@@ -20,3 +20,7 @@ Read the current private project Directory, production desk, creative guide and 
 ## Reusable motion library
 
 Produce many distinct kinetic type, animated speech bubbles, transition/reveal mechanics, alert and notification treatments. Keep the established project visual language, but vary motion, composition and rhythm instead of recoloring one template. Use quick purposeful cues with editable generic labels until approved scene placement. Consolidate transparent masters, editable generators, a manifest and actual decoded/composited previews into organized packs. Verify alpha endpoints and output framing; keep candidate versus integrated/approved status clear. Assign separate motion-family workers without pausing unrelated scene production or modifying active timelines. Keep private media and production references in their authorized storage.
+
+### Genuine 3D render quality
+
+When the project calls for actual 3D, render real geometry with an appropriate 3D engine: modeled forms, physical lighting and material/shadow behavior, beveled surfaces and coherent camera/projection. Do not treat flat vector/PIL animation with simulated perspective as a final 3D deliverable. Compare actual decoded samples to authorized current project visual references; preserve editable scene sources, preview and compositing proofs. Retain earlier flat concepts only as clearly marked references; prioritize authentic project-specific quality, varied mechanics and continuous independent scene progress over quantity alone.
