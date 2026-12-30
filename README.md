@@ -2,6 +2,10 @@
 
 Reusable, dependency-free motion studies and guide tooling. Examples use synthetic cards only. Keep production footage, identity mappings, credentials, private guide content and media references in their authorized storage.
 
+## Production standard
+
+All editing agents must follow [AGENTS.md](AGENTS.md): cloud-first parallel production, coherent visual identity, energetic picture and sound, continuous work across unfinished sections, and separate revision/QC work. Read the private project-specific guidance and actual references before generating assets.
+
 ## Cloud and Mac mini handoff
 
 Start in the **private project Directory**. Open the production desk’s **Resolve setup** tab, then the **Resolve media** tab in the Directory. Those records identify the active cut and the last verified transfer. The public files here are reusable tools and synthetic studies. Keep project identifiers, private links, production footage, screenshots and recovery files in their existing authorized storage.
